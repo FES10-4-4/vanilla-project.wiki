@@ -1,10 +1,18 @@
-바닐라 프로젝트 wiki 페이지 입니다 🌞 <br>
-팀 그라운드 룰, 스크럼, 회고 과정을 기록하는 공간입니다.
+>바닐라 프로젝트 wiki 페이지 입니다<br>
+>팀 그라운드 룰, 스크럼, 회고 과정을 기록하는 공간입니다.
+
+<br>
+<br>
+
+<img src="https://github.com/FES10-4-4/vanilla-project/assets/167097136/15f1766e-695c-44c7-b775-6a3d0fbfcca6" width="600px" /> <br>
+## (프로젝트 이름)은 어떤 서비스인가요?
+- 프로젝트 설명
+- 프로젝트 설명
+- 프로젝트 설명
 
 <br>
 
-## 👨‍💻Project Members 👩‍💻
-
+## 👨‍💻 프로젝트 팀원 소개 👩‍💻
 <table>
    <tr>
     <td align="center"><b><a href="https://github.com/jaehwan-space">👑 김재환</a></b></td>
