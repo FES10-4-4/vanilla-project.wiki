@@ -5,7 +5,7 @@
 <br>
 
 <img src="https://github.com/FES10-4-4/vanilla-project/assets/167097136/15f1766e-695c-44c7-b775-6a3d0fbfcca6" width="600px" /> <br>
-## (프로젝트 이름)은 어떤 서비스인가요?
+# (프로젝트 이름)은 어떤 서비스인가요?
 - 프로젝트 설명
 - 프로젝트 설명
 - 프로젝트 설명
